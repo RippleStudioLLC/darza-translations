@@ -959,6 +959,7 @@ msgid "Auto-Fire"
 msgstr "Автоматическая стрельба"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInput.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/MobileUI.cs
 msgid "Aim Assist"
@@ -1517,6 +1518,189 @@ msgstr ""
 msgid "Tier 6: 40,000+ silver"
 msgstr ""
 
+#. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>MP<c/>"
+msgstr "{chance}% <c#A9D7F2>Шанс Украсть<c/> {amount} <c#A9D7F2>ОМ<c/>"
+
+#. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>HP<c/>"
+msgstr "{chance}% <c#A9D7F2>Шанс Украсть<c/> {amount} <c#A9D7F2>ОЗ<c/>"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "DPS"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Ability Speed"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Ability Cost"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Buff Duration"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Debuff Duration"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Status Duration"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Effect Radius"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Potion Efficacy"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Projectile Size"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Heals"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Fortifies"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Restores"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "HP on Kill"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "MP on Kill"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Prevents Death"
+msgstr "Защищает от Смерти"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Prevents HP Regen"
+msgstr "Предотвращает Регенерацию ОЗ"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Prevents MP Regen"
+msgstr "Предотвращает Регенерацию ОМ"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Breaks on Trial Fail"
+msgstr "Ломается при Провале Испытания"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "HP Leech Chance"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "MP Leech Chance"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "HP Leech"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "MP Leech"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Shoot"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Linger"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On Ability Use:"
+msgstr "При Использовании Умения:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On Damage Taken:"
+msgstr "При Получении Урона:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On Enemy Hit:"
+msgstr "При попадании по Врагу:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On Kill:"
+msgstr "При Убийстве:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Avg Damage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Range"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "RoF"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Shots"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Ignores Armor"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Homing"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Accuracy"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Arc"
+msgstr "Дуга"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "<c#A9D7F2>Pierces Entities<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Health Cost"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Mana Cost"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Cooldown"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "% max HP"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Divine Object"
 msgstr "Божественный Объект"
@@ -1728,16 +1912,6 @@ msgstr "Используется:"
 msgid "<c#A9D7F2>Ignores{0} Armor<c/>{pierceMarks}"
 msgstr "<c#A9D7F2>Игнорирует {0} Брони<c/>{pierceMarks}"
 
-#. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>MP<c/>"
-msgstr "{chance}% <c#A9D7F2>Шанс Украсть<c/> {amount} <c#A9D7F2>ОМ<c/>"
-
-#. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>HP<c/>"
-msgstr "{chance}% <c#A9D7F2>Шанс Украсть<c/> {amount} <c#A9D7F2>ОЗ<c/>"
-
 #. {0} is a plus or minus sign.
 #. {1} is a number.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -1802,6 +1976,10 @@ msgid "<c#A9D7F2>Ignores Terrain<c/>"
 msgstr "<c#A9D7F2>Игнорирует Ландшафт<c/>"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "+{step}% <c#A9D7F2>Damage a Volley on the Same Enemy, up to<c/> +{most}%"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "{proj.Ricochet} <c#A9D7F2>Ricochet<c/>{ricochetMarks}"
 msgid_plural "{proj.Ricochet} <c#A9D7F2>Ricochets<c/>{ricochetMarks}"
 msgstr[0] "{proj.Ricochet} <c#A9D7F2>Рикошет<c/>{ricochetMarks}"
@@ -1863,10 +2041,6 @@ msgstr ""
 msgid "On Collect:"
 msgstr ""
 
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Enemy Hit:"
-msgstr "При попадании по Врагу:"
-
 #. {0} is the heading "Fortifies:".
 #. {2} is marks for the item's quality and affixes, which may be empty.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -1900,6 +2074,10 @@ msgstr "Дуга:"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Spread:"
 msgstr "Разброс:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Shots:"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Charge:"
@@ -1971,10 +2149,6 @@ msgid "Ring"
 msgstr "Кольцо"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Arc"
-msgstr "Дуга"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Begin Channel:"
 msgstr "Начало Концентрации:"
 
@@ -1995,6 +2169,18 @@ msgstr "{0} <c#965285>{initialMana} ОМ<c/>{_costMarks}"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Max Channel: "
 msgstr "Максимум Концентрации: "
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Orbit:<c/> {radius} ({turn}°/s)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s, Returns)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s)"
+msgstr ""
 
 #. {1} is a number.
 #. {3} is marks for the item's quality and affixes, which may be empty.
@@ -2093,22 +2279,6 @@ msgstr "{sign}{percent}% Длительности Дебаффа{2}"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Traits:"
 msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Prevents HP Regen"
-msgstr "Предотвращает Регенерацию ОЗ"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Prevents MP Regen"
-msgstr "Предотвращает Регенерацию ОМ"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Prevents Death"
-msgstr "Защищает от Смерти"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Breaks on Trial Fail"
-msgstr "Ломается при Провале Испытания"
 
 #. {0} is the heading "Heals:".
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2272,18 +2442,6 @@ msgid "<c#{affixColor}>{sign}{affix.ManaOnKill} MP on Kill<c/>"
 msgstr "<c#{affixColor}>{sign}{affix.ManaOnKill} ОМ за Убийство<c/>"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Ability Use:"
-msgstr "При Использовании Умения:"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Damage Taken:"
-msgstr "При Получении Урона:"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Kill:"
-msgstr "При Убийстве:"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Restores:"
 msgstr "Восстанавливает:"
 
@@ -2436,6 +2594,18 @@ msgstr ""
 "<c#7CF7FF>Использование:<c/> Щелкните на любой, принадлежащий вам, титул, чтобы немедленно его экипировать.\n"
 "\n"
 "<c#FF1E14>Все покупки возврату не подлежат.<c/>"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/ItemCompareTip.cs
+msgid "No differences"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/ItemCompareTip.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/CosmeticSpotlight.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/EffectSpotlight.cs
+msgid "Equipped"
+msgstr "Экипировано"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/OyunsRerollingTooltip.cs
 msgid "<c#298e35>Affixes<c/> are rerolled whole: tick the affix and every bonus it grants rolls again, never landing on the same affix twice."
@@ -3093,13 +3263,6 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
 msgid "0 titles shown"
 msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/CosmeticSpotlight.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/EffectSpotlight.cs
-msgid "Equipped"
-msgstr "Экипировано"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
 msgid "Owned - click to equip"
@@ -9241,6 +9404,10 @@ msgid "Vesta, Axis Gatesguard"
 msgstr "Веста, Страж Ворот Аксиса"
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "Teleporting...  (stand still, again to cancel)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
 msgid "Joining your party...  (stand still, again to cancel)"
 msgstr ""
 
@@ -14589,6 +14756,10 @@ msgid "Invalid character type (should be impossible)"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
+msgid "You need {travelAsks} Item Power to travel there. Returning you to safety."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
 msgid "Could not reach the world you were summoned to. Returning you to safety."
 msgstr ""
 
@@ -14941,18 +15112,18 @@ msgstr ""
 msgid "{nameMarkup} started a trial <c#{color}>{effectiveRunName}<c/>"
 msgstr ""
 
-#. {2} is the name of a place, such as a dungeon.
+#. {1} is the name of a place, such as a dungeon, and its level, such as "LV 25".
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
-msgid "{nameMarkup} opened the <c#{color}>{2}<c/>"
+msgid "{nameMarkup} opened the {1}"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
 msgid "Invalid world"
 msgstr ""
 
-#. {2} is the name of a place, such as a dungeon.
+#. {1} is the name of a place, such as a dungeon, and its level, such as "LV 25".
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
-msgid "{player.ChatNameMarkup} opened the <c#{color}>{2}<c/>"
+msgid "{player.ChatNameMarkup} opened the {1}"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
@@ -15010,6 +15181,20 @@ msgid ""
 "Your controller disconnected, so the game escaped for you.\n"
 "\n"
 "The Impermanence totem demands standing your ground for the full escape ritual, so this counted against it. Repeated escapes like this may result in the removal of the Impermanence totem from this character."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
+msgid ""
+"You travelled to your party without standing still for its 3 seconds.\n"
+"\n"
+"The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated travels like this may result in the removal of the Impermanence totem from this character."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
+msgid ""
+"You teleported without standing still for its 3 seconds.\n"
+"\n"
+"The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated teleports like this may result in the removal of the Impermanence totem from this character."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/PresentOpeningManager.cs
@@ -15311,6 +15496,10 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
 msgid "You need {asks} Item Power to teleport there."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
+msgid "Stand still for 3 seconds to teleport."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
@@ -15974,6 +16163,14 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs
 msgid "You need {needed} Item Power to enter this dungeon."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs
+msgid "You need {asks} Item Power to enter this dungeon."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs
+msgid "You need {asks} Item Power to travel there."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs

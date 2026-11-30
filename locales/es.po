@@ -40,6 +40,7 @@ msgstr "Experiencia"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/PetSlotUnlockPopup.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Dm/DmAttachPicker.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketSellPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 #: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
 msgid "Silver"
 msgstr "Plata"
@@ -127,6 +128,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/Map/Activatable/AxisTradePost.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileNpcTooltip.cs
 msgid "Trade"
@@ -1031,6 +1033,7 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopUI.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketSellPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 msgid "Backpack"
 msgstr "Mochila"
 
@@ -2872,6 +2875,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 msgid "Ready"
 msgstr ""
 
@@ -6398,6 +6402,10 @@ msgid "Activate Ability"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Use Guild Banner"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Quick Pickup"
 msgstr ""
 
@@ -7362,6 +7370,10 @@ msgid "Show Barrier Potion Button"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "Show Guild Banner Button"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 msgid "Show DM Button"
 msgstr ""
 
@@ -8068,15 +8080,65 @@ msgid "<c#ffffff>HATED<c/>  <c#9a9a9a>Hardcore All Totems Enabled  +50% Loot / S
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "NPC Trade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 msgid "You"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
-msgid "Too many items selected!"
+msgid "Select items to see offer"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
-msgid "You have confirmed"
+msgid "No backpack"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "NPC offer ready"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Not enough space in your bag!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{otherName} does not have enough space!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/ChainingPortal.cs
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/SoloDungeonStatue.cs
+msgid "Not enough silver!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Would exceed your silver limit!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Completing trade..."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{otherName} has confirmed"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Waiting for confirmation..."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Both sides accepted. Confirm to trade."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Offer ready to accept"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{otherName} has accepted"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
@@ -8084,11 +8146,97 @@ msgid "You have accepted"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
-msgid "Are you sure you want to trade these items?"
+msgid "Select items to offer"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Click items or enter silver to offer"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Click items to offer"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Confirmed"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 msgid "Confirm Trade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Accepted"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid ""
+"Confirm trade with {other}?\n"
+"You send {sendGross} silver ({sendNet} after tax) and receive {recvNet} silver after tax."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid ""
+"Confirm trade with {other}?\n"
+"You send {sendGross} silver ({sendNet} after tax)."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid ""
+"Confirm trade with {other}?\n"
+"You receive {recvNet} silver after tax."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Are you sure you want to trade these items?"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Too high"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Over cap"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{net} net"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{taxPct}% tax"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "after tax"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "No space"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Low silver"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "Silver cap"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{selectedCount} + silver"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "{selectedCount} offered"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "0 offered"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
+msgid "No offer"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TrialsLeaderboardMenu.cs
@@ -8366,19 +8514,15 @@ msgid "Loading gem storage..."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "{GemStorageRules.GemsPerDust} gems become 1 soulbound dust."
+msgid "Maxed"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "{GemStorageRules.GemsPerDust} {gem.Data.Id}s become 1 soulbound {dust.Id}."
+msgid "{gemsToMax} to HATED"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Use gems straight from storage. Stops at a maxed stat."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Move gems into your inventory, one slot each."
+msgid "{gemsToMax} left"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
@@ -8389,43 +8533,12 @@ msgstr ""
 msgid "Crush {gems}"
 msgstr ""
 
-#. {2} is something the game fills in.
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "{gems} {name}{2} into {dusts} dust"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Pick a gem to crush."
-msgstr ""
-
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
 msgid "Consume {usable}"
 msgstr ""
 
-#. {2} is something the game fills in.
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "{usable} {name}{2}, raising the stat each gives"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Pick a gem to consume."
-msgstr ""
-
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
 msgid "Take {usable}"
-msgstr ""
-
-#. {2} is something the game fills in.
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "{usable} {name}{2} into your inventory"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Pick a gem to take."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Gems.cs
-msgid "Working..."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Vault/VaultWindow.Moves.cs
@@ -15836,11 +15949,6 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/ChainingPortal.cs
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/SoloDungeonStatue.cs
-msgid "Not enough silver!"
-msgstr ""
-
-#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/ChainingPortal.cs
-#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/SoloDungeonStatue.cs
 msgid "Not enough gold!"
 msgstr ""
 
@@ -16132,6 +16240,26 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
 msgid "The trade was canceled because it could not be saved. Try again in a moment."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
+msgid "Silver cannot be traded right now."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
+msgid "Not enough silver for this trade."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
+msgid "This trade would exceed the silver limit."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
+msgid "The trade was canceled because a player does not have enough silver."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
+msgid "The trade was canceled because a player would exceed the silver limit."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/World.GameObjects.cs

@@ -1311,7 +1311,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/GuildBoard/GuildEnergyCard.cs
-msgid "{time} left"
+msgid "Paused: {time} left"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
@@ -1322,6 +1322,11 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/GuildBoard/GuildEnergyCard.cs
 msgid "Paused: no energy"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/GuildBoard/GuildEnergyCard.cs
+msgid "{time} left"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
@@ -1907,6 +1912,16 @@ msgstr "Используется:"
 msgid "<c#A9D7F2>Ignores{0} Armor<c/>{pierceMarks}"
 msgstr "<c#A9D7F2>Игнорирует {0} Брони<c/>{pierceMarks}"
 
+#. chance is a whole percent, amount a whole number
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>MP on Weapon and Ability Hits<c/>"
+msgstr ""
+
+#. chance is a whole percent, amount a whole number
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>HP on Weapon and Ability Hits<c/>"
+msgstr ""
+
 #. {0} is a plus or minus sign.
 #. {1} is a number.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2057,6 +2072,32 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#FFFFFF>Heal:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} of damage dealt<c/>"
 msgstr "<c#FFFFFF>Лечение:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} от нанесенного урона<c/>"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Barrier Burst, {count} Shot:<c/>"
+msgid_plural "<c#A9D7F2>Barrier Burst, {count} Shots:<c/>"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Heal Burst, {count} Shot:<c/>"
+msgid_plural "<c#A9D7F2>Heal Burst, {count} Shots:<c/>"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Damage Burst, {count} Shot:<c/>"
+msgid_plural "<c#A9D7F2>Damage Burst, {count} Shots:<c/>"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#. {0} is the heading "Heals:".
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{0} <c#14CC2C>{amount} HP<c/>"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#A9D7F2>Hits All Enemies in Arc<c/>"
@@ -2289,6 +2330,10 @@ msgstr "{boostPrefix}<c#{statHex}>{2}{3} {name} ({proc.ProcStatDuration}с)<c/>"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Cooldown:"
 msgstr "Откат:"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On Mana Damage Taken"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "After Channeling:"

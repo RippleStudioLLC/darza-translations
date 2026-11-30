@@ -1577,14 +1577,6 @@ msgid "MP Leech"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
-msgid "Shoot"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
-msgid "Linger"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "On Ability Use:"
 msgstr ""
@@ -2538,11 +2530,7 @@ msgid "No differences"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/ItemCompareTip.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/CosmeticSpotlight.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/EffectSpotlight.cs
-msgid "Equipped"
+msgid "vs"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/OyunsRerollingTooltip.cs
@@ -3193,6 +3181,13 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
 msgid "0 titles shown"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/CosmeticSpotlight.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/EffectSpotlight.cs
+msgid "Equipped"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs

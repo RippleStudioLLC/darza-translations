@@ -4124,10 +4124,6 @@ msgid "LV {level}, {where}"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
-msgid "{rate}, +{percent}% from essences"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
 msgid "Attune this slot to {name}? Its {lost} essences are lost, and your sacrifice returns to your bag."
 msgstr ""
 
@@ -15625,6 +15621,10 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Entities/Player.Leveling.cs
 msgid "Your glory opened pet token slot {after}."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Entities/Player.Party.cs
+msgid "You can't travel to your party from The Beyond."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Entities/Player.PartyFinder.cs

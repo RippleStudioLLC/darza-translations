@@ -1112,6 +1112,7 @@ msgstr "Zapisz"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PartyFinder/PartyFinderSearchWindow.cs
 msgid "Reset"
 msgstr "Resetuj"
@@ -1241,6 +1242,14 @@ msgid "Reforge"
 msgstr "Przekuj"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+msgid "Disable Stage Mode"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+msgid "Enable Stage Mode"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PartyFinder/PartyFinderWindow.cs
 msgid "Leave Party"
 msgstr "Opuść drużynę"
@@ -1271,8 +1280,43 @@ msgstr "Awansuj na lidera"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Make Moderator"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Remove Moderator"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Add to Stage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Remove from Stage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Party Mute"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Party Unmute"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
 msgid "Kick from Party"
 msgstr "Wyrzuć z Drużyny"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
+msgid "Ban from Party"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
@@ -2769,6 +2813,7 @@ msgid "Intermediate+ Relic Fragments"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/OyunsRerollingTooltip.cs
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
 msgid "Roll Scrolls"
 msgstr ""
 
@@ -5831,12 +5876,14 @@ msgstr ""
 msgid "Hit Key"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/Components/PriorityRuleOption.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/Components/SwitchOption.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 msgid "Off"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/Components/PriorityRuleOption.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/Components/SwitchOption.cs
 msgid "On"
 msgstr ""
@@ -6681,6 +6728,22 @@ msgstr ""
 msgid "Cursor"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Container Pickup"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Auto-Consume Gems"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "The container pickup key takes the first item matched by the highest enabled rule. Items no rule matches stay in the container."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Reset Priority Order"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGameplay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileChatPage.cs
 msgid "Chat"
@@ -7206,6 +7269,21 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 msgid "Show Dust Buff Container"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "Boss Health Bar Display"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "Numbers"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "Show Boss Bar Sprite"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
@@ -8871,6 +8949,14 @@ msgstr ""
 msgid "Temporary while ranked"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/VoiceMicButton.cs
+msgid "You are muted in this party's voice chat."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/VoiceMicButton.cs
+msgid "Stage Mode is active. Only allowed speakers can talk."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/NewDailyQuestsNode.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/ScoreLeaderboardRefreshNode.cs
 msgid "Next Quests In: <c#{shieldColor}>{nextQuestsText}<c/>"
@@ -8889,6 +8975,18 @@ msgid "Not in a party"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Stage: OFF"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Stage: ON"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Stage Mode"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
 msgid "In your world"
 msgstr ""
 
@@ -8898,6 +8996,26 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
 msgid "Offline"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Party Muted"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "On Stage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Moderator"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Banned"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
+msgid "Unban"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/PlatinumLabel.cs
@@ -9556,6 +9674,38 @@ msgid "{old.Name} left the party."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "Party voice is now in Stage Mode (only allowed speakers can talk)."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "Party Stage Mode is now off (everyone can talk)."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You were made a party moderator."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You are no longer a party moderator."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You were muted in party voice chat."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You were unmuted in party voice chat."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You can now speak on stage in party voice chat."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
+msgid "You were removed from the stage in party voice chat."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/World.cs
 msgid "Party EXP bonus: +{pool}% ({newCount} members)."
 msgstr ""
 
@@ -9819,6 +9969,46 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "The game was updated. Please restart it to finish."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Stat Gems"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Health, Mana & Barrier Potions"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Other Consumables"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Weapon Upgrade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Ability Upgrade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Armor Upgrade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Accessory Upgrade"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Special, Unique & Relic Gear"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Gear for My Class"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Data/LootPickupRules.cs
+msgid "Everything Else"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Graphics/DarzaWindow.cs
@@ -15592,7 +15782,19 @@ msgid "Guild Commands: /guild invite, /guild join, /guild decline, /guild leave,
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PartyCommands.cs
+msgid "Party ({party.Members.Count}) - Stage Mode:"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PartyCommands.cs
 msgid "Party ({party.Members.Count}):"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PartyCommands.cs
+msgid "No players are banned from your party."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PartyCommands.cs
+msgid "Banned from party ({count}):"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
@@ -15625,6 +15827,15 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/SubscriptionCommands.cs
 msgid "No answer about your subscription. Please check it in Platino's Store before trying again."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/TestingKitsCommand.cs
+msgid "Testing kits are off. New characters start at level 1 with their starting gear again; the other game servers pick it up within 30 seconds."
+msgstr ""
+
+#. {0} is something the game fills in.
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/TestingKitsCommand.cs
+msgid "Could not save the testing kits switch to the database, so it is still {0}. Check the server log and try again."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HuntBosses.cs

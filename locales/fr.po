@@ -1917,16 +1917,6 @@ msgstr ""
 msgid "<c#A9D7F2>Ignores{0} Armor<c/>{pierceMarks}"
 msgstr ""
 
-#. chance is a whole percent, amount a whole number
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>MP on Weapon and Ability Hits<c/>"
-msgstr ""
-
-#. chance is a whole percent, amount a whole number
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>HP on Weapon and Ability Hits<c/>"
-msgstr ""
-
 #. {0} is a plus or minus sign.
 #. {1} is a number.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -1949,6 +1939,7 @@ msgstr ""
 msgid "AoE {bombIndex}:"
 msgstr ""
 
+#. amount is a heal in HP, count how many of the cast's shots give it
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Heals:"
 msgstr ""
@@ -1958,6 +1949,7 @@ msgstr ""
 msgid "{0} <c#14CC2C>{bombDamageText} HP<c/>"
 msgstr ""
 
+#. fortify is barrier points, count how many of the cast's shots give it
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Fortifies:"
 msgstr ""
@@ -1969,6 +1961,7 @@ msgstr ""
 msgid "{0} <c#4BBAF2>{1} BP<c/>{2}"
 msgstr ""
 
+#. amount is damage, count how many of the cast's shots deal it
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Damage:"
 msgstr ""
@@ -1990,8 +1983,9 @@ msgstr ""
 msgid "<c#A9D7F2>Ignores Terrain<c/>"
 msgstr ""
 
+#. step and most are percents, as 8 and 40
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "+{step}% <c#A9D7F2>Damage a Volley on the Same Enemy, up to<c/> +{most}%"
+msgid "+{step}% <c#A9D7F2>Damage a Volley<c/> (max +{most}%)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2077,27 +2071,16 @@ msgstr ""
 msgid "<c#FFFFFF>Heal:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} of damage dealt<c/>"
 msgstr ""
 
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Barrier Burst, {count} Shot:<c/>"
-msgid_plural "<c#A9D7F2>Barrier Burst, {count} Shots:<c/>"
-msgstr[0] ""
-msgstr[1] ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Heal Burst, {count} Shot:<c/>"
-msgid_plural "<c#A9D7F2>Heal Burst, {count} Shots:<c/>"
-msgstr[0] ""
-msgstr[1] ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Damage Burst, {count} Shot:<c/>"
-msgid_plural "<c#A9D7F2>Damage Burst, {count} Shots:<c/>"
-msgstr[0] ""
-msgstr[1] ""
-
 #. {0} is the heading "Heals:".
+#. amount is a heal in HP, count how many of the cast's shots give it
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "{0} <c#14CC2C>{amount} HP<c/>"
+msgid "{0} <c#14CC2C>{amount} HP<c/>{healMarks} <c#A9D7F2>(x{count})<c/>"
+msgstr ""
+
+#. {0} is the heading "Fortifies:".
+#. fortify is barrier points, count how many of the cast's shots give it
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{0} <c#4BBAF2>{fortify} BP<c/>{barrierMark} <c#A9D7F2>(x{count})<c/>"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2224,6 +2207,16 @@ msgstr ""
 #. {4} is extra text, which may be empty.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "{sign}{1} {name} IP{3}{4}"
+msgstr ""
+
+#. ip is the Item Power of leech the ring hands each weapon and ability hit, as 2
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "+{ip} HP Leech IP"
+msgstr ""
+
+#. ip is the Item Power of leech the ring hands each weapon and ability hit, as 2
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "+{ip} MP Leech IP"
 msgstr ""
 
 #. {2} is marks for the item's quality and affixes, which may be empty.

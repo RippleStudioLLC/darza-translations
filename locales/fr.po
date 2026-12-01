@@ -9088,6 +9088,10 @@ msgstr ""
 msgid "You already have this skin equipped"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TourButton.cs
+msgid "Tutorial"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "The Essence Altar"
 msgstr ""

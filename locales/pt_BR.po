@@ -9199,6 +9199,10 @@ msgstr "Você já tem este efeito de partícula equipado"
 msgid "You already have this skin equipped"
 msgstr "Você já tem esta skin equipada"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TourButton.cs
+msgid "Tutorial"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "The Essence Altar"
 msgstr ""

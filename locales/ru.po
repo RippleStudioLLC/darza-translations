@@ -9222,6 +9222,10 @@ msgstr ""
 msgid "You already have this skin equipped"
 msgstr "Вы уже экипировали этот скин"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TourButton.cs
+msgid "Tutorial"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "The Essence Altar"
 msgstr ""

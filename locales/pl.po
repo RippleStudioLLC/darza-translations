@@ -783,6 +783,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Attainments/AttainmentsHubSection.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleAccountCustomizationMenu.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/CharacterList/ClassDetailPanel.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/PackageStore/CosmeticSpotlight.cs
 msgid "Locked"
@@ -933,6 +934,10 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "You're already closest to this Boss!"
 msgstr "Jesteś już najbliżej tego bossa!"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/BossTeleportLock.cs
+msgid "You're already near this Boss!"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Components/LoadingBar.cs
 msgid "{done} / {total} MB"
@@ -3585,6 +3590,10 @@ msgstr ""
 msgid "Pet Token Slot 3 unlocked!"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
+msgid "Token {slotIndex} opens at {needed} glory on an Isolation character ({glory} now)."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleEssenceCollectPage.cs
 msgid "Essence Collection"
 msgstr ""
@@ -3878,6 +3887,10 @@ msgid "Called dungeon"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "Back in {time}"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "Nobody there"
 msgstr ""
 
@@ -4017,10 +4030,6 @@ msgid "Resting"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-msgid "Back in {time}"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "{number} of {hours}"
 msgstr ""
 
@@ -4061,11 +4070,11 @@ msgid "Nothing is up"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
-msgid "Teleports"
+msgid "Upcoming"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
-msgid "Upcoming"
+msgid "Teleports"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
@@ -4210,11 +4219,11 @@ msgid "Essence Altar"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
-msgid "Attune a slot to a unique or special drop. Kills of the enemies that drop it fill the slot with essences, up to 100, and each essence adds 1% to its chance. Getting it spends the essences."
+msgid "Attune a slot to a unique or special drop. Kills of the enemies that drop it fill the slot with essences, with no limit, and each essence adds 0.5% to its chance. Getting it spends the essences."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
-msgid "Sacrifice an item of the same item power or more and every essence you gain has a 50% chance of a second. The item is spent with the essences when the drop comes, and taking it back before then sets the slot's essences to 0."
+msgid "Sacrifice an item of the same item power or more and every kill that gives the slot an essence gives it two. The item is spent with the essences when the drop comes, and taking it back before then sets the slot's essences to 0."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
@@ -4238,7 +4247,7 @@ msgid "<c#{color}>ATTUNE<c/> to a Special/Unique item. Select it in the upper we
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
-msgid "<c#{color}>SACRIFICE<c/> a Special/Unique Item of equal or higher IP than the one you're hunting. Sacrificing an item will increase your essence gain 50%, but pulling out a sacrificed item will reset all essence progress. Upon dropping your Attuned item, your sacrifice is lost to the void."
+msgid "<c#{color}>SACRIFICE<c/> a Special/Unique Item of equal or higher IP than the one you're hunting. Sacrificing an item will double your essence gain, but pulling out a sacrificed item will reset all essence progress. Upon dropping your Attuned item, your sacrifice is lost to the void."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
@@ -9233,7 +9242,7 @@ msgid "Gather essences"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "A kill of an enemy that drops your item can give the slot an essence, up to 100. Each essence makes the item 1% more likely to drop, so a full slot doubles its chance. When the item drops, the essence count returns to 0."
+msgid "A kill of an enemy that drops your item can give the slot an essence, with no limit. Each essence makes the item 0.5% more likely to drop, so 200 essences double its chance. When the item drops, the essence count returns to 0."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9241,7 +9250,7 @@ msgid "Sacrifice (optional)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Place a Special or Unique item of equal or higher IP here to raise your essence gain by 50%. Taking it back resets the slot's essences, and it is lost to the void when your item drops."
+msgid "Place a Special or Unique item of equal or higher IP here to double your essence gain. Taking it back resets the slot's essences, and it is lost to the void when your item drops."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9503,14 +9512,6 @@ msgid "Choose the main boss you're looking to hunt. These are experienced diffic
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Calling the bosses"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Bosses come only when hunters call them. Each miniboss you slay takes 45 seconds off the timer of the boss you hunt, and each Dominion dungeon you clear takes 90. Timers that haven't been cut in 5 minutes pause until someone returns to the hunt."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "The Reoccurring Ritual (Darza)"
 msgstr ""
 
@@ -9520,6 +9521,14 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "Pick a monolith. When it says \"Ready\" anyone may begin the fight by teleporting. Monolith fights earn your guild energy, but are also hosts to rare loot, at an Item Power relative to their difficulty."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Calling the hunts"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Main and Guild Hunts only return when hunters call them. Each miniboss you slay takes 45 seconds off your hunts' timers, each Dominion dungeon you clear takes 90, and slaying your Main or Guild Hunt takes 2 minutes off the other. If your hunts are already up, the time goes to the one closest to returning. Timers nobody cuts for 5 minutes pause."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -15816,6 +15825,10 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
 msgid "You need {asks} Item Power to teleport there."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
+msgid "You're already near {bossName}!"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs

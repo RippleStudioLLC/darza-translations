@@ -485,6 +485,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Alerts/Alert.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Both"
 msgstr ""
 
@@ -6018,6 +6019,7 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/PartyListMenu.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/PartyWidget.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 #: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "Party"
 msgstr ""
@@ -6380,10 +6382,12 @@ msgid "Voice"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Voice Chat"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "World"
 msgstr ""
 
@@ -6716,7 +6720,6 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGameplay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGameplayPage.cs
-#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Spooky Content"
 msgstr ""
 
@@ -9852,7 +9855,11 @@ msgid "Terms of Service"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
-msgid "This update contains spooky content. Are you okay with being spooked?"
+msgid "We've recently added voice chat! Would you like to enable it?"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
+msgid "Who would you like to talk with? World is only with other players within your proximity."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs

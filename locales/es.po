@@ -6123,6 +6123,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Push to Talk"
 msgstr ""
 
@@ -6405,6 +6406,7 @@ msgid "Talk Mode"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopAudioPage.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Open Mic"
 msgstr ""
 
@@ -7604,6 +7606,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialTour.cs
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Done"
 msgstr ""
 
@@ -9869,6 +9872,18 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Who would you like to talk with? World is only with other players within your proximity."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
+msgid "How would you like to talk? Push to Talk sends your voice only while you hold a key or button. Open Mic sends it whenever you speak."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
+msgid "Choose a button to hold while you talk: select the box on the right, then press the button. You'll also find it in Options under Controller."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
+msgid "Hold this key while you talk. Click it, then press another key to change it. You'll also find it in Options under Audio."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs

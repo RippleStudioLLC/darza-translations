@@ -1685,8 +1685,8 @@ msgstr "При Использовании Умения:"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Damage Taken:"
-msgstr "При Получении Урона:"
+msgid "On HP Reduction:"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2028,6 +2028,13 @@ msgstr "<c#A9D7F2>Пробивает Существ<c/>{0}"
 msgid "<c#A9D7F2>Ignores Terrain<c/>"
 msgstr "<c#A9D7F2>Игнорирует Ландшафт<c/>"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{proj.WallBounce} <c#A9D7F2>Bounce<c/>{bounceMarks}"
+msgid_plural "{proj.WallBounce} <c#A9D7F2>Bounces<c/>{bounceMarks}"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 #. step and most are percents, as 8 and 40
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "+{step}% <c#A9D7F2>Damage a Volley<c/> (max +{most}%)"
@@ -2116,6 +2123,10 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#FFFFFF>Heal:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} of damage dealt<c/>"
 msgstr "<c#FFFFFF>Лечение:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} от нанесенного урона<c/>"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#FF5A5A>Marked<c/> ({time}s)"
+msgstr ""
 
 #. {0} is the heading "Heals:".
 #. amount is a heal in HP, count how many of the cast's shots give it
@@ -2237,15 +2248,23 @@ msgid "Max Channel: "
 msgstr "Максимум Концентрации: "
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Decoy<c/> ({time}s)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "on Impact"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#A9D7F2>Orbit:<c/> {radius} ({turn}°/s)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s, Returns)"
+msgid "<c#A9D7F2>Travel:<c/> {far} (Returns)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s)"
+msgid "<c#A9D7F2>Travel:<c/> {far}"
 msgstr ""
 
 #. {1} is a number.
@@ -2372,7 +2391,11 @@ msgid "Cooldown:"
 msgstr "Откат:"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Mana Damage Taken"
+msgid "On MP Reduction"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On HP Reduction"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -9701,11 +9724,11 @@ msgid "Vesta, Axis Gatesguard"
 msgstr "Веста, Страж Ворот Аксиса"
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
-msgid "Teleporting...  (stand still, again to cancel)"
+msgid "Teleporting...  (again to cancel)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
-msgid "Joining your party...  (stand still, again to cancel)"
+msgid "Joining your party...  (again to cancel)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
@@ -15570,14 +15593,14 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
 msgid ""
-"You travelled to your party without standing still for its 3 seconds.\n"
+"You travelled to your party without waiting out its 1.5 seconds.\n"
 "\n"
 "The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated travels like this may result in the removal of the Impermanence totem from this character."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
 msgid ""
-"You teleported without standing still for its 3 seconds.\n"
+"You teleported without waiting out its 1.5 seconds.\n"
 "\n"
 "The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated teleports like this may result in the removal of the Impermanence totem from this character."
 msgstr ""
@@ -15900,7 +15923,7 @@ msgid "You're already near {bossName}!"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
-msgid "Stand still for 3 seconds to teleport."
+msgid "Teleporting takes 1.5 seconds."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
@@ -16811,6 +16834,9 @@ msgstr ""
 
 #~ msgid "Nothing attached"
 #~ msgstr "Ничего не прикреплено"
+
+#~ msgid "On Damage Taken:"
+#~ msgstr "При Получении Урона:"
 
 #~ msgid "Only gems can be banked."
 #~ msgstr "Только самоцветы можно поместить в банк."

@@ -1658,7 +1658,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Damage Taken:"
+msgid "On HP Reduction:"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
@@ -2001,6 +2001,11 @@ msgstr ""
 msgid "<c#A9D7F2>Ignores Terrain<c/>"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{proj.WallBounce} <c#A9D7F2>Bounce<c/>{bounceMarks}"
+msgid_plural "{proj.WallBounce} <c#A9D7F2>Bounces<c/>{bounceMarks}"
+msgstr[0] ""
+
 #. step and most are percents, as 8 and 40
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "+{step}% <c#A9D7F2>Damage a Volley<c/> (max +{most}%)"
@@ -2086,6 +2091,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#FFFFFF>Heal:<c/> <c#b3b3b3>{ProjDesc.TetherHealDamageFraction} of damage dealt<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#FF5A5A>Marked<c/> ({time}s)"
 msgstr ""
 
 #. {0} is the heading "Heals:".
@@ -2208,15 +2217,23 @@ msgid "Max Channel: "
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Decoy<c/> ({time}s)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "on Impact"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#A9D7F2>Orbit:<c/> {radius} ({turn}°/s)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s, Returns)"
+msgid "<c#A9D7F2>Travel:<c/> {far} (Returns)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Travel:<c/> {far} ({travel}/s)"
+msgid "<c#A9D7F2>Travel:<c/> {far}"
 msgstr ""
 
 #. {1} is a number.
@@ -2343,7 +2360,11 @@ msgid "Cooldown:"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "On Mana Damage Taken"
+msgid "On MP Reduction"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "On HP Reduction"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -9562,11 +9583,11 @@ msgid "Vesta, Axis Gatesguard"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
-msgid "Teleporting...  (stand still, again to cancel)"
+msgid "Teleporting...  (again to cancel)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
-msgid "Joining your party...  (stand still, again to cancel)"
+msgid "Joining your party...  (again to cancel)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/World.cs
@@ -15414,14 +15435,14 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
 msgid ""
-"You travelled to your party without standing still for its 3 seconds.\n"
+"You travelled to your party without waiting out its 1.5 seconds.\n"
 "\n"
 "The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated travels like this may result in the removal of the Impermanence totem from this character."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/ImpermanenceDisconnectMonitor.cs
 msgid ""
-"You teleported without standing still for its 3 seconds.\n"
+"You teleported without waiting out its 1.5 seconds.\n"
 "\n"
 "The Impermanence totem demands standing your ground before you leave a fight, so this counted against it. Repeated teleports like this may result in the removal of the Impermanence totem from this character."
 msgstr ""
@@ -15736,7 +15757,7 @@ msgid "You're already near {bossName}!"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
-msgid "Stand still for 3 seconds to teleport."
+msgid "Teleporting takes 1.5 seconds."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs

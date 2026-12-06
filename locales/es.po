@@ -1650,6 +1650,10 @@ msgid "On HP Reduction:"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "On MP Reduction:"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "On Enemy Hit:"
 msgstr "Al golpear a un enemigo:"
@@ -2358,6 +2362,28 @@ msgid "On HP Reduction"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#A9D7F2>Spark, on Collect:<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "<c#FFFFFF>{sparkPercent}%{sparkMarks}<c/> <c#A9D7F2>Chance for a Spark, on Collect:<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Restores:"
+msgstr ""
+
+#. {0} is the heading "Restores:".
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{0} <c#965285>{projDesc.AllyMana} MP<c/>"
+msgstr ""
+
+#. {0} is the heading "Fortifies:".
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{0} <c#4BBAF2>{projDesc.AllyFortify} BP<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "After Channeling:"
 msgstr ""
 
@@ -2501,10 +2527,6 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#{affixColor}>{sign}{affix.ManaOnKill} MP on Kill<c/>"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Restores:"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopKyleTestTooltip.cs
@@ -4161,7 +4183,7 @@ msgid "Essence Altar"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
-msgid "Attune a slot to a unique or special drop. Kills of the enemies that drop it fill the slot with essences, with no limit, and each essence adds 0.5% to its chance. Getting it spends the essences."
+msgid "Attune a slot to a unique or special drop. Kills of the enemies that drop it fill the slot with essences, with no limit, and each essence adds 0.5% to its chance. Getting it spends the essences. Attuning costs {price} silver at the Tavern's altar and nothing at an altar a dungeon raises."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
@@ -4206,6 +4228,10 @@ msgid "Attune"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "Attune:"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Dm/DmAttachPicker.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 msgid "Clear"
@@ -4240,11 +4266,27 @@ msgid "LV {level}, {where}"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "Attuning here costs {price} silver, and you have {silver}."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
 msgid "Attune this slot to {name}? Its {lost} essences are lost, and your sacrifice returns to your bag."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
 msgid "Attune this slot to {name}? Its {lost} essences are lost."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "Attune this slot to {name} for {price} silver?"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "Attune this slot to {name} for {price} silver? Its {lost} essences are lost, and your sacrifice returns to your bag."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "Attune this slot to {name} for {price} silver? Its {lost} essences are lost."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
@@ -4322,6 +4364,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
 msgid "This character can only sacrifice items it earned itself."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
+msgid "You do not have enough silver to attune here."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Attune/AttuneMenu.cs
@@ -9172,7 +9218,7 @@ msgid "A green frame is an upgrade over what you wear, orange is gear you can we
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Here you see the item's power (IP), who drops it and how often. Press Attune to set the slot to hunt it."
+msgid "Here you see the item's power (IP), who drops it and how often. Press Attune to set the slot to hunt it. At the Tavern's altar that costs {price} silver; at an altar a dungeon raises it is free."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs

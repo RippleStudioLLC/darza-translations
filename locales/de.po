@@ -15864,6 +15864,10 @@ msgstr ""
 msgid "The ocean waves begin to churn violently..."
 msgstr ""
 
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Monoliths.cs
+msgid "This fight is too close to completion to join now."
+msgstr ""
+
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Void.cs
 msgid "You are marked for corruption."
 msgstr ""

@@ -924,10 +924,12 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/BossHealthBar.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
 msgid "You're already closest to this Boss!"
 msgstr "Вы уже ближе всех к Боссу!"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/BossTeleportLock.cs
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
 msgid "You're already near this Boss!"
 msgstr ""
 
@@ -1189,6 +1191,7 @@ msgstr "Сбросить размещение, масштаб и видимос�
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileNpcTooltip.cs
+#: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "Teleport"
 msgstr "Телепорт"
 
@@ -2933,6 +2936,10 @@ msgid "An Arena is starting, click Join to enter!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
+msgid "{player} has reached {boss}"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
 #: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "{fromName} wants to trade."
 msgstr "{fromName} хочет обменяться с вами."
@@ -2966,6 +2973,10 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/DominionGateScreen.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "Set Hunt"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/DominionGateScreen.cs
+msgid "Hunts open at LV {level}"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/DominionGateScreen.cs
@@ -15961,6 +15972,11 @@ msgid "That dungeon is no longer open."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
+msgid "That fight is over."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
 msgid "You need {asks} Item Power to teleport there."
 msgstr ""
 
@@ -15999,6 +16015,10 @@ msgstr ""
 #. {0} is something the game fills in.
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/TestingKitsCommand.cs
 msgid "Could not save the testing kits switch to the database, so it is still {0}. Check the server log and try again."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
+msgid "Nobody is at that fight now."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HuntBosses.cs

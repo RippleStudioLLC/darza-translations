@@ -2937,6 +2937,14 @@ msgid "An Arena is starting, click Join to enter!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
+msgid "{boss} has spawned"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
+msgid "{boss} is ready"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
 msgid "{player} has reached {boss}"
 msgstr ""
 

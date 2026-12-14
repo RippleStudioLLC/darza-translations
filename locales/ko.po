@@ -15875,6 +15875,22 @@ msgstr ""
 msgid "Nobody is at that fight now."
 msgstr ""
 
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HotZone.cs
+msgid "Corruption has spread to the East!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HotZone.cs
+msgid "Corruption has spread to the North!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HotZone.cs
+msgid "Corruption has spread to the South!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HotZone.cs
+msgid "Corruption has spread to the West!"
+msgstr ""
+
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HuntBosses.cs
 msgid "Who dares mistake our glorious land as their own?"
 msgstr ""

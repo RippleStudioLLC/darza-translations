@@ -3069,6 +3069,22 @@ msgid "The Wild West"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+msgid "North"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+msgid "East"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+msgid "South"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+msgid "West"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
 msgid "Spawn Point"
 msgstr ""
 
@@ -9516,7 +9532,7 @@ msgid "Main and Guild Hunts only return when hunters call them. Each miniboss yo
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Hunts in the region the corruption is spreading through (named in the map's corner with its time left) come first, with purple motes behind them, and under the Corruption priority the one that suits you best is picked for you. Pick another yourself and it holds until the corruption moves on. Your picks reset when you change character or leave to the main menu."
+msgid "Hunts in the region the corruption is spreading through (named with its time left on each Dominion's button along the top, or in the map's corner inside a Dominion) come first, with purple motes behind them, and under the Corruption priority the one that suits you best is picked for you. Pick another yourself and it holds until the corruption moves on. Your picks reset when you change character or leave to the main menu."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs

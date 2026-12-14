@@ -974,8 +974,8 @@ msgstr "Esconder jugadores"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInventoryHidden.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateHuntPanel.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapDungeonTip.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
 msgid "LV {level}"
 msgstr ""
 
@@ -1108,6 +1108,7 @@ msgid "Reset"
 msgstr "reiniciar"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
 msgid "More"
 msgstr "Más"
 
@@ -2989,21 +2990,16 @@ msgid "Armor"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
+msgid "Corruption"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
 msgid "Weapon"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
 msgid "Less"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
-msgid "More ({low})"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
-msgid "Recommended"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
@@ -3018,6 +3014,11 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/TradeMenu.cs
 msgid "Ready"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateCorruption.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Spreading Corruption"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
@@ -3052,6 +3053,26 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
 msgid "Beach Village"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "The Frozen North"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "The Old East"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "The Molten South"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "The Wild West"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateMapPane.cs
@@ -3893,27 +3914,11 @@ msgid "North Village"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-msgid "The Frozen North"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "East Village"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-msgid "The Old East"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "South Village"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-msgid "The Molten South"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-msgid "The Wild West"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
@@ -4054,6 +4059,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
 msgid "In the Dominion..."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
+msgid "More ({low})"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
@@ -9495,7 +9504,7 @@ msgid "Gear priority"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Choose the gear you want most: weapon, ability, armor or ring. Each hunt below then changes to a recommended pick that's rare drops are upgrades for you."
+msgid "Corruption, the first choice, leads you to the region the corruption is spreading through, and picks its best hunts for you. Or choose the gear you want most: weapon, ability, armor or ring, and each hunt below changes to a pick whose rare drops are upgrades for you."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9523,7 +9532,11 @@ msgid "Calling the hunts"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Main and Guild Hunts only return when hunters call them. Each miniboss you slay takes 45 seconds off your hunts' timers, each Dominion dungeon you clear takes 90, and slaying your Main or Guild Hunt takes 2 minutes off the other. If your hunts are already up, the time goes to the one closest to returning. Timers nobody cuts for 5 minutes pause."
+msgid "Main and Guild Hunts only return when hunters call them. Each miniboss you slay and each Dominion dungeon you clear takes time off your hunts' timers, and slaying your Main or Guild Hunt takes time off the other: 30 seconds for a level 24, 40 for a level 25, and more the higher its level. Time taken off a Main or Guild Hunt in the region the corruption is spreading through counts twice, wherever you earned it. If your hunts are already up, the time goes to the one closest to returning. Timers nobody cuts for 90 seconds pause. Only one Main Hunt stands in a region at a time: the next waits until a minute after the last falls."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Hunts in the region the corruption is spreading through (named in the map's corner with its time left) come first, with purple motes behind them, and under the Corruption priority the one that suits you best is picked for you. Pick another yourself and it holds until the corruption moves on. Your picks reset when you change character or leave to the main menu."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs

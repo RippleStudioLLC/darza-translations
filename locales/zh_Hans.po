@@ -1073,12 +1073,26 @@ msgid "12:00 AM"
 msgstr "12:00 AM"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-msgid "HUD Layout - drag elements to move"
-msgstr "HUD 布局 - 拖动元素以移动位置"
+msgid "HUD Layout - drag to move, Ctrl+click or drag a box to select several"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "HUD Layout"
+msgstr "HUD 布局"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "UI Scale"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Select an element to edit"
 msgstr "选择要编辑的元素"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "{count} element"
+msgid_plural "{count} elements"
+msgstr[0] ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
@@ -1140,11 +1154,6 @@ msgstr "点击选中元素，拖动即可移动"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Size"
 msgstr "大小"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
-msgid "HUD Layout"
-msgstr "HUD 布局"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Nothing to undo."
@@ -16783,6 +16792,9 @@ msgstr ""
 #: DarzasDominion/DarzaGameServer/Worlds/WorldManager.cs
 msgid "The Tavern is updating. Try escaping again in a moment."
 msgstr ""
+
+#~ msgid "HUD Layout - drag elements to move"
+#~ msgstr "HUD 布局 - 拖动元素以移动位置"
 
 #~ msgid "to close Map View"
 #~ msgstr "关闭地图"

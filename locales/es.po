@@ -1061,12 +1061,27 @@ msgid "12:00 AM"
 msgstr "12:00 a. m."
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-msgid "HUD Layout - drag elements to move"
+msgid "HUD Layout - drag to move, Ctrl+click or drag a box to select several"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "HUD Layout"
+msgstr "Disposición del HUD"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "UI Scale"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Select an element to edit"
 msgstr "Selecciona un elemento para editar"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "{count} element"
+msgid_plural "{count} elements"
+msgstr[0] ""
+msgstr[1] ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
@@ -1128,11 +1143,6 @@ msgstr "Toca un elemento para seleccionarlo, arrástralo para moverlo"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Size"
 msgstr "Tamaño"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
-msgid "HUD Layout"
-msgstr "Disposición del HUD"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Nothing to undo."

@@ -1071,12 +1071,28 @@ msgid "12:00 AM"
 msgstr "12:00 AM"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-msgid "HUD Layout - drag elements to move"
-msgstr "Схема Интерфейса - перетаскивайте элементы для перемещения"
+msgid "HUD Layout - drag to move, Ctrl+click or drag a box to select several"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "HUD Layout"
+msgstr "Схема Интерфейса"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "UI Scale"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Select an element to edit"
 msgstr "Выберите элемент для редактирования"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "{count} element"
+msgid_plural "{count} elements"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
@@ -1138,11 +1154,6 @@ msgstr "Нажмите на элемент, чтобы его выбрать. П
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Size"
 msgstr "Размер"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
-msgid "HUD Layout"
-msgstr "Схема Интерфейса"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Nothing to undo."
@@ -17006,6 +17017,9 @@ msgstr ""
 
 #~ msgid "Experience: <c#{color}>{player.ActualExp}<c/>"
 #~ msgstr "Опыт: <c#{color}>{player.ActualExp}<c/>"
+
+#~ msgid "HUD Layout - drag elements to move"
+#~ msgstr "Схема Интерфейса - перетаскивайте элементы для перемещения"
 
 #~ msgid "Increase the bank by <c#e8e881>{gain}<c/> gems for {price}?"
 #~ msgstr "Увеличить размер банка на <c#e8e881>{gain}<c/> самоцветов за {price}?"

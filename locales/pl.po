@@ -1079,12 +1079,28 @@ msgid "12:00 AM"
 msgstr "00:00"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-msgid "HUD Layout - drag elements to move"
-msgstr "Układ HUD - przeciągaj elementy, aby je przemieścić"
+msgid "HUD Layout - drag to move, Ctrl+click or drag a box to select several"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "HUD Layout"
+msgstr "Układ HUD"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "UI Scale"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Select an element to edit"
 msgstr "Wybierz element do edycji"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
+msgid "{count} element"
+msgid_plural "{count} elements"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
@@ -1146,11 +1162,6 @@ msgstr "Dotknij elementu, aby go zaznaczyć, przeciągnij, aby go przesunąć"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Size"
 msgstr "Rozmiar"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
-msgid "HUD Layout"
-msgstr "Układ HUD"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Hud/HudEditOverlay.cs
 msgid "Nothing to undo."
@@ -16911,6 +16922,9 @@ msgstr ""
 #: DarzasDominion/DarzaGameServer/Worlds/WorldManager.cs
 msgid "The Tavern is updating. Try escaping again in a moment."
 msgstr ""
+
+#~ msgid "HUD Layout - drag elements to move"
+#~ msgstr "Układ HUD - przeciągaj elementy, aby je przemieścić"
 
 #~ msgid ""
 #~ "Join Date\n"

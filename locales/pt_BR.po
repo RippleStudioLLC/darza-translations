@@ -339,10 +339,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/Map/Activatable/PetCustomizationStation.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Alerts/Alert.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/CharacterCustomizationPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/ItemSelectionOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/PetCustomizationPage.cs
 msgid "Confirm"
 msgstr "Confirmar"
 
@@ -2906,6 +2906,26 @@ msgstr ""
 "<c#FF1E14>Os preços podem mudar sem aviso prévio.\n"
 "\n"
 "Todas as compras são não-reembolsáveis.<c/>"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Legacy"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Homage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Modern"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Choose your UI style"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "You can change it any time in Options."
+msgstr ""
 
 #. {0} is the name of an essence.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/DiscoveredEssenceDisplay.cs
@@ -7105,14 +7125,6 @@ msgid "Interface"
 msgstr "Interface"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
-msgid "MMO UI"
-msgstr "UI de MMO"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
-msgid "HUD Sidebar"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 msgid "Render distance"
 msgstr "Distância de Renderização"
@@ -7642,6 +7654,10 @@ msgstr "Disposição das Opções"
 msgid "Window"
 msgstr "Janela"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+msgid "UI Style"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileChatPage.cs
 msgid "Chat Visibility"
 msgstr "Visibilidade do Chat"
@@ -7865,7 +7881,6 @@ msgstr "Deslocamento da Interface"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialTour.cs
-#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Done"
 msgstr "Concluído"
 
@@ -16992,6 +17007,9 @@ msgstr "A Taverna está em atualização. Tente escapar novamente em instantes."
 #~ msgstr ""
 #~ "Visto por Último\n"
 #~ "<c#0xb5b5b5>{text}<c/>"
+
+#~ msgid "MMO UI"
+#~ msgstr "UI de MMO"
 
 #~ msgid "Members: <c#{color}>{_guildInfo.Members.Count}/{GameConstants.Max_Guild_Members}<c#0x00FF00>({3})<c/>"
 #~ msgstr "Membros: <c#{color}>{_guildInfo.Members.Count}/{GameConstants.Max_Guild_Members}<c#0x00FF00>({3})<c/>"

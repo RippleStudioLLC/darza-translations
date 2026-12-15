@@ -339,10 +339,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/Map/Activatable/PetCustomizationStation.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Alerts/Alert.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/CharacterCustomizationPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/ItemSelectionOverlay.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/KyleCharacterCustomizationMenu.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/KylePages/PetCustomizationPage.cs
 msgid "Confirm"
 msgstr "Подтвердить"
 
@@ -2900,6 +2900,26 @@ msgid ""
 "<c#FF1E14>Prices are subject to change without warning.\n"
 "\n"
 "All purchases are non-refundable.<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Legacy"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Homage"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Modern"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "Choose your UI style"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/UiStylePicker.cs
+msgid "You can change it any time in Options."
 msgstr ""
 
 #. {0} is the name of an essence.
@@ -7109,14 +7129,6 @@ msgid "Interface"
 msgstr "Интерфейс"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
-msgid "MMO UI"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
-msgid "HUD Sidebar"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 msgid "Render distance"
 msgstr "Дальность прорисовки"
@@ -7649,6 +7661,10 @@ msgstr "Схема Настроек"
 msgid "Window"
 msgstr "Окно"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+msgid "UI Style"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileChatPage.cs
 msgid "Chat Visibility"
 msgstr "Видимость Чата"
@@ -7872,7 +7888,6 @@ msgstr "Смещение Интерфейса"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialTour.cs
-#: DarzasClient/DarzasDominion/Darza/Scenes/MainMenuScene.cs
 msgid "Done"
 msgstr "Готово"
 

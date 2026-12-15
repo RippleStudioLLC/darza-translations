@@ -46,6 +46,15 @@ msgid "Silver"
 msgstr "Srebro"
 
 #: DarzasClient/DarzasDominion/Darza/Game/Boosts/ClientBoosts.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketBrowsePage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketHistoryView.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketSellPage.cs
+#: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
+msgid "Shiny"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/Boosts/ClientBoosts.cs
 #: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
 msgid "Loot"
 msgstr "Łup"
@@ -1392,13 +1401,6 @@ msgid "{time} left"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketBrowsePage.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketHistoryView.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/MarketBoard/MarketSellPage.cs
-msgid "Shiny"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/BoostTooltip.cs
 msgid "{left} paused"
 msgstr "{left} wstrzymano"
 
@@ -1621,11 +1623,13 @@ msgstr ""
 
 #. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>MP<c/>"
 msgstr "{chance}% <c#A9D7F2>Szansy na kradzież<c/> {amount} <c#A9D7F2>MP<c/>"
 
 #. chance is a whole percent or a range such as 26-39; amount is a whole number or a range such as 1-12
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "{chance}% <c#A9D7F2>Chance to Leech<c/> {amount} <c#A9D7F2>HP<c/>"
 msgstr "{chance}% <c#A9D7F2>Szansy na kradzież<c/> {amount} <c#A9D7F2>HP<c/>"
 
@@ -1779,6 +1783,7 @@ msgid "Arc"
 msgstr "Łuk"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#A9D7F2>Pierces Entities<c/>"
 msgstr ""
 
@@ -1796,6 +1801,32 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
 msgid "% max HP"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Rate"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
+msgid "Radius"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Summon Duration"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Summon Health"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Max Summons"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.Figures.cs
+msgid "Bond"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -2066,6 +2097,10 @@ msgstr "Promień:"
 msgid "Rate:"
 msgstr "Częstotliwość:"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Range:"
+msgstr "Zasięg:"
+
 #. {0} is marks for the item's quality and affixes, which may be empty.
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "<c#A9D7F2>Pierces Entities<c/>{0}"
@@ -2108,10 +2143,6 @@ msgstr "-{finalVariance}% <c#A9D7F2>Celność<c/>{1}"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "{0}% <c#A9D7F2>Chance to Crit for<c/> {1}% <c#A9D7F2>Damage<c/>"
 msgstr "{0}% <c#A9D7F2>Szansy na krytyczne trafienie za <c/>{1}% <c#A9D7F2>Obrażeń<c/>"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Range:"
-msgstr "Zasięg:"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Duration:"
@@ -2295,11 +2326,23 @@ msgid "Max Channel: "
 msgstr "Maksymalny czas ładowania: "
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "<c#A9D7F2>Decoy<c/> ({time}s)"
+msgid "on Impact"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "on Impact"
+msgid "Bond:"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Summon:"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Health:"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Max:"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
@@ -3106,6 +3149,7 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateCorruption.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+#: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
 msgid "Spreading Corruption"
 msgstr ""
 
@@ -4044,6 +4088,10 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
 msgid "Frostspire"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
+msgid "Krampus' Factory"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
@@ -7102,11 +7150,6 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
-msgid "Radius"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopGraphicsPage.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/MobileGraphicsPage.cs
 msgid "Never"
 msgstr ""
 
@@ -9625,15 +9668,23 @@ msgid "Gear priority"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Corruption, the first choice, leads you to the region the corruption is spreading through, and picks its best hunts for you. Or choose the gear you want most: weapon, ability, armor or ring, and each hunt below changes to a pick whose rare drops are upgrades for you."
+msgid "Corruption, the first choice, leads you to the region the corruption is spreading through: it picks that region's best hunts for you, and moves your picks along each time it spreads. Or choose the gear you want most: weapon, ability, armor or ring, and each hunt below changes to a pick whose rare drops are upgrades for you."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Pick a miniboss to hunt, based on what it drops. Killing minibosses and completing dungeons speeds up the respawn timer for your Main/Guild Hunts. Between main events, these will show up as your quests."
+msgid "Each hunt window is a row of cards: drag or scroll along it to see them all, and press one to pick it. Here, pick a miniboss to hunt, based on what it drops. Killing minibosses and completing dungeons speeds up the respawn timer for your Main/Guild Hunts. Between main events, these will show up as your quests."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
 msgid "Choose the main boss you're looking to hunt. These are experienced difficulty bosses, and are key to entering harder dungeons. They also have rare drops that reflect their level."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Reading a card"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Each card shows its boss, its level in its difficulty's colour, and a bar for its health or the time until it returns. Below that is the gear it drops that your character can wear, then the dungeon it opens and that dungeon's gear for you, taking turns when there are several. Your pick wears a border in its hunt's colour, the same as its quest arrow."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9657,7 +9708,15 @@ msgid "Main and Guild Hunts only return when hunters call them. Each miniboss yo
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Hunts in the region the corruption is spreading through (named with its time left on each Dominion's button along the top, or in the map's corner inside a Dominion) come first, with purple motes behind them, and under the Corruption priority the one that suits you best is picked for you. Pick another yourself and it holds until the corruption moves on. Your picks reset when you change character or leave to the main menu."
+msgid "One region at a time is corrupted, for 10 to 20 minutes, before the corruption spreads clockwise to the next (its region and time left are on each Dominion's button along the top, or in the map's corner inside a Dominion). That region's hunts come first in each window, with purple motes behind them. Under the Corruption priority your picks follow it as it spreads; a hunt you pick yourself holds until it moves on. Your picks reset when you change character or leave to the main menu."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "Corruption's rewards"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
+msgid "While you're in the corrupted region, or in one of its dungeons, you get +10% loot, Exp, silver and shiny chance. On the map, purple motes stream into that region. The portals to its dungeons give off purple motes too, even where they stand outside it."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9677,7 +9736,7 @@ msgid "Dominions"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Each button is a regional Dominion server and shows how many players are in it. Its small squares are its bosses: red means one is active, and squares filling up are running timers."
+msgid "Each button is a regional Dominion server. It shows how many players are in it, and the region its corruption is spreading through with the time left before it moves on."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -15864,10 +15923,6 @@ msgid "HATED"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
-msgid "+{percent}% Shiny chance"
-msgstr ""
-
-#: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
 msgid "<c#{hex}>{shinyRate} Shiny<c/>"
 msgstr ""
 
@@ -15903,6 +15958,10 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
 msgid "{who} earned your guild {name}: {effects} for {duration}!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs
+msgid "+{percent}% Shiny chance"
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Boosting/BoostBreakdowns.cs

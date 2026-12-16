@@ -17,6 +17,10 @@ msgstr ""
 msgid "Your microphone would not start ({failure})."
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Audio/Voice/VoiceChat.cs
+msgid "Voice chat could not start on this computer."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/Attunements.cs
 msgid "{what} dropped: the essences gathered for it are spent."
 msgstr ""

@@ -709,6 +709,7 @@ msgid "{done} of 3 done"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Attainments/AttainmentsHubHome.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/DominionGateScreen.cs
 msgid "Event"
 msgstr ""
 

@@ -536,6 +536,19 @@ msgstr ""
 msgid "Close Game"
 msgstr "关闭游戏"
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/AreaTitle.cs
+msgid "LV {level}-{high}"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/AreaTitle.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInventory.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInventoryHidden.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateHuntPanel.cs
+msgid "LV {level}"
+msgstr "等级 {level}"
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Attainments/AttainmentCurrentScoreNode.cs
 msgid "Spendable Score: <c#{shieldColor}>{Player.MySpendableScore}<c/>"
 msgstr "可用积分: <c#{shieldColor}>{Player.MySpendableScore}<c/>"
@@ -989,15 +1002,6 @@ msgstr "辅助瞄准"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/MobileUI.cs
 msgid "Hide Players"
 msgstr "隐藏其他玩家"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInventory.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopInventoryHidden.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateColumn.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Gate/GateHuntPanel.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapDungeonTip.cs
-msgid "LV {level}"
-msgstr "等级 {level}"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
 msgid "Character Unlocks"
@@ -16765,6 +16769,10 @@ msgstr[0] ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Spawning/ObolCurrencyManager.cs
 msgid "Received {amountText} from {sourceName}!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/SummonTransition.cs
+msgid "Everyone here is being moved to {where}. Nothing can hurt you until then."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Trading/NpcTrade.cs

@@ -16787,6 +16787,10 @@ msgstr[1] ""
 msgid "Received {amountText} from {sourceName}!"
 msgstr ""
 
+#: DarzasDominion/DarzaGameServer/Worlds/SummonTransition.cs
+msgid "Everyone here is being moved to {where}. Nothing can hurt you until then."
+msgstr ""
+
 #: DarzasDominion/DarzaGameServer/Worlds/Trading/NpcTrade.cs
 #: DarzasDominion/DarzaGameServer/Worlds/Trading/Trade.cs
 msgid "The trade was canceled because an offered item changed."

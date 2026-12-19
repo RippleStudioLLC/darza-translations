@@ -946,12 +946,12 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/BossHealthBar.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapEntries.cs
-#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
+#: DarzasDominion/DarzaGameServer/Worlds/World.Summon.cs
 msgid "You're already closest to this Boss!"
 msgstr "Você é o mais próximo do Chefe!"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/BossTeleportLock.cs
-#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
+#: DarzasDominion/DarzaGameServer/Worlds/World.Summon.cs
 msgid "You're already near this Boss!"
 msgstr ""
 
@@ -1883,16 +1883,40 @@ msgid "Boosts:"
 msgstr "Impulsos:"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Open to receive 1 weapon of {min} to {max} IP!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Open to receive 1 ability of {min} to {max} IP!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Open to receive 1 armor of {min} to {max} IP!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Open to receive 1 ring of {min} to {max} IP!"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "It is always one your class can equip."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "Items received are <c#A567E0>Soulbound.<c/>"
+msgstr "Itens recebidos terão o status <c#A567E0>Interligado<c/>."
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
+msgid "{ip} IP"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Open to receive your item!"
 msgstr "Abra para receber o seu item!"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Open to receive 1 random item!"
 msgstr "Abra para receber 1 item aleatório"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
-msgid "Items received are <c#A567E0>Soulbound.<c/>"
-msgstr "Itens recebidos terão o status <c#A567E0>Interligado<c/>."
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/DesktopItemTooltip.cs
 msgid "Some items may be <c#A567E0>Soulbound.<c/>"
@@ -2872,6 +2896,7 @@ msgstr ""
 "Um item com 0 de Poder de Item custa 1."
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Tooltips/OyunsRerollingTooltip.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
 msgid "Upgrade Bar"
 msgstr "Barra de Aprimoramento"
 
@@ -8444,7 +8469,11 @@ msgid "Reroll Cost"
 msgstr "Custo de Rerrolagem"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
-msgid "This duplicate is a lower quality than the item you are rerolling. It still fuels the reroll and still makes the whole reroll free, and half of what the reroll would have cost still goes in the upgrade bar, but only a duplicate of the SAME quality adds its own share to the bar."
+msgid "This duplicate is a lower quality than the item you are rerolling. It still makes the whole reroll free, and it puts the silver its own share is worth at its own quality in the upgrade bar: {amount} silver, {percent}% of this item's bar. It rolls no upgrade chance of its own."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "This duplicate is a lower quality than the item you are rerolling. It still makes the whole reroll free, but this item is already at maximum quality, so there is no upgrade bar to fill."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
@@ -8500,6 +8529,14 @@ msgid "Duplicate: the whole reroll is free."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "Lower quality: the whole reroll is free, and the copy adds {percent}% to the upgrade bar."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "Lower quality: the whole reroll is free; this item is at maximum quality, so there is no bar to fill."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
 msgid "Nothing Selected"
 msgstr "Nada Selecionado"
 
@@ -8526,8 +8563,32 @@ msgid "Quality Value"
 msgstr "Valor de Qualidade"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "Spend <c#9CDBE1>{fuelName}<c/> on the upgrade bar of <c#9CDBE1>{itemName}<c/>?"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "<c#ff9a52>Nothing is selected to reroll. The affix, quality points and traits all stay exactly as they are, and the duplicate is used up.<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "<c#FFD24A>It is a lower quality than this item, and the silver its share is worth fills the upgrade bar ({from}% to 100%), so the item gains a quality point.<c/>"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "It is a lower quality than this item, so it puts in the silver its share is worth: the upgrade bar moves from {from}% to {to}%."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
 msgid "Upgrade Roll"
 msgstr "Melhoria de Rolagem"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "That duplicate is a lower quality than this item, so it puts in the silver its own share is worth: {amount} silver."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
+msgid "<c#ff9a52>That duplicate is a lower quality than this item, which is already at maximum quality, so it adds no upgrade progress.<c/>"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/Reroll/RerollMenu2.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/RerollMenu.cs
@@ -9736,31 +9797,31 @@ msgid "Event attainments run alongside Holiday Events, every other month. They g
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Gear priority"
+msgid "Priorities (Optional)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Corruption, the first choice, leads you to the region the corruption is spreading through: it picks that region's best hunts for you, and moves your picks along each time it spreads. Or choose the gear you want most: weapon, ability, armor or ring, and each hunt below changes to a pick whose rare drops are upgrades for you."
+msgid "Choose which piece of gear you want to upgrade the most, and we'll choose the optimal bosses to hunt for you. Or just hit 'Enter Dominion' if you just want to follow the spread of corruption for bonus loot!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Each hunt window is a row of cards: drag or scroll along it to see them all, and press one to pick it. Here, pick a miniboss to hunt, based on what it drops. Killing minibosses and completing dungeons speeds up the respawn timer for your Main/Guild Hunts. Between main events, these will show up as your quests."
+msgid "Personal hunts are always available, relatively low difficulty bosses. Slaying these and completing dungeons will speed up respawns of your main/guild hunts!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Choose the main boss you're looking to hunt. These are experienced difficulty bosses, and are key to entering harder dungeons. They also have rare drops that reflect their level."
+msgid "Main Hunts are higher level bosses, and are your leads to higher level dungeons and loot in each difficulty bracket!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Reading a card"
+msgid "Additional Hunt Info"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Each card shows its boss, its level in its difficulty's colour, and a bar for its health or the time until it returns. Below that is the gear it drops that your character can wear, then the dungeon it opens and that dungeon's gear for you, taking turns when there are several. Your pick wears a border in its hunt's colour, the same as its quest arrow."
+msgid "Rare drops usable by your character, dungeon drops, and that dungeon's rare drops, are listed below the bosses in that order. If you want info on other loot from each boss/dungeon, hover any selection for a second."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "The Reoccurring Ritual (Darza)"
+msgid "The Ritual (Darza Fight)"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -9768,39 +9829,11 @@ msgid "The Ritual Counter shows which Aspects have been slain already, slaying a
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Pick a monolith. When it says \"Ready\" anyone may begin the fight by teleporting. Monolith fights earn your guild energy, but are also hosts to rare loot, at an Item Power relative to their difficulty."
+msgid "Guild Hunts are mid level fights per difficulty, but are the only method of gaining guild energy! More info on that in your Guild Hall."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Calling the hunts"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Main and Guild Hunts only return when hunters call them. Each miniboss you slay and each Dominion dungeon you clear takes time off your hunts' timers, and slaying your Main or Guild Hunt takes time off the other: 30 seconds for a level 24, 40 for a level 25, and more the higher its level. Time taken off a Main or Guild Hunt in the region the corruption is spreading through counts twice, wherever you earned it. If your hunts are already up, the time goes to the one closest to returning. Timers nobody cuts for 90 seconds pause. Only one Main Hunt stands in a region at a time: the next waits until a minute after the last falls."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "One region at a time is corrupted, for 10 to 20 minutes, before the corruption spreads clockwise to the next (its region and time left are on each Dominion's button along the top, or in the map's corner inside a Dominion). That region's hunts come first in each window, with purple motes behind them. Under the Corruption priority your picks follow it as it spreads; a hunt you pick yourself holds until it moves on. Your picks reset when you change character or leave to the main menu."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Corruption's rewards"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "While you're in the corrupted region, or in one of its dungeons, you get +10% loot, Exp, silver and shiny chance. On the map, purple motes stream into that region. The portals to its dungeons give off purple motes too, even where they stand outside it."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "The Dominion Map"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Your picks show on the map, and marks where you'll arrive. Press a marker to swap your hunt here instead."
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
-msgid "Your picks show on the map. Press a marker to hunt it."
+msgid "While a zone is corrupted, loot/exp/silver gain is boosted 10%! It also becomes the default zone to spawn in if nothing else is selected, so groups should generally form around it!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Tutorials/TutorialScripts.cs
@@ -15755,6 +15788,18 @@ msgid "You have the max loot boost time."
 msgstr "Você atingiu o tempo máximo de bônus de saque."
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
+msgid "This crate holds nothing your class can equip"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
+msgid "You have no inventory space to open this crate"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
+msgid "Unboxed a <c#A567E0>Soulbound<c/> {given.Data.Id}"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmUseItemHandler.cs
 msgid "You have no inventory space to consume this Mystery Box"
 msgstr ""
 
@@ -16094,6 +16139,7 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/PlayerCommands.cs
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
+#: DarzasDominion/DarzaGameServer/Worlds/World.Summon.cs
 msgid "That fight is over."
 msgstr ""
 
@@ -16136,10 +16182,6 @@ msgstr ""
 #. {0} is something the game fills in.
 #: DarzasDominion/DarzaGameServer/Worlds/Commands/TestingKitsCommand.cs
 msgid "Could not save the testing kits switch to the database, so it is still {0}. Check the server log and try again."
-msgstr ""
-
-#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Callouts.cs
-msgid "Nobody is at that fight now."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HotZone.cs
@@ -16813,6 +16855,10 @@ msgid "You need {asks} Item Power to travel there."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs
+msgid "That character needs {asks} Item Power to enter this dungeon."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Worlds/GameObjects/Map/Activatable/Portal.cs
 msgid "You are already in that dungeon."
 msgstr ""
 
@@ -16958,6 +17004,10 @@ msgstr "O jogador que te invocou saiu."
 #: DarzasDominion/DarzaGameServer/Worlds/World.GameObjects.cs
 msgid "Speedrun invalidated - another player entered the dungeon"
 msgstr "Corrida Contra o Tempo invalidada - outro jogador entrou na masmorra"
+
+#: DarzasDominion/DarzaGameServer/Worlds/World.Summon.cs
+msgid "Nobody is at that fight now."
+msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/WorldManager.cs
 msgid "Failed to transfer servers. Please reconnect."

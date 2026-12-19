@@ -7904,6 +7904,106 @@ msgstr ""
 msgid "Apply"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Standard looks straight down. 3D tilts the camera and gives walls height. Classic is the older renderer."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "How detailed the shadows cast by lights are in 3D."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The sun and moon cross the sky in 3D and cast shadows that move with them."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Blurs the top and bottom of the screen in 3D, like a photo of a miniature."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades the far ground into haze in 3D."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Lower draws the world blurrier and runs faster."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "When other players who stand close to you fade out."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "How visible a faded player stays."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The bits that fly off an enemy when a shot hits it."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades large enemies below you, so they do not cover shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The dark outline around characters, enemies and objects."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fills in the corners of outlines."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The soft dark glow behind characters, enemies and objects."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "How dark the glow filter is."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Darkens the edges of the screen."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Light spreads around lamps, crystals and spells."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The dark outline around shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The soft dark glow behind shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Smooths the edges of sprites that are scaled or turned."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The trails that follow shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Shots light up the ground around them."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The shadows under characters and objects."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Blends the edges where two kinds of ground meet."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Rain, snow and other weather."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The moving backgrounds past the edge of a dungeon."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionSearchBar.cs
 msgid "Search settings..."
 msgstr ""

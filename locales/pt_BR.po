@@ -126,6 +126,14 @@ msgstr "Habilidade disponível em {seconds} segundos!"
 msgid "Potion available in {seconds} seconds!"
 msgstr "Poção disponível em {seconds} segundos!"
 
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/Entities/Player.cs
+msgid "Not enough health to keep channeling."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/Entities/Player.cs
+msgid "Not enough mana to keep channeling."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/GameObject.cs
 msgid "(unbound)"
 msgstr ""

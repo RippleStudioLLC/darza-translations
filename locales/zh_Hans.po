@@ -126,6 +126,14 @@ msgstr "技能冷却还剩 {seconds} 秒"
 msgid "Potion available in {seconds} seconds!"
 msgstr "药水冷却还剩 {seconds} 秒"
 
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/Entities/Player.cs
+msgid "Not enough health to keep channeling."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/Entities/Player.cs
+msgid "Not enough mana to keep channeling."
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/GameObject.cs
 msgid "(unbound)"
 msgstr ""

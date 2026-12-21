@@ -126,6 +126,14 @@ msgstr ""
 msgid "Potion available in {seconds} seconds!"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/GameObject.cs
+msgid "(unbound)"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/Objects/GameObject.cs
+msgid "the left stick"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/Objects/Map/Activatable/AphroditeCraftingStation.cs
 msgid "Talk"
 msgstr "Говорить"
@@ -960,6 +968,30 @@ msgstr "Вы уже ближе всех к Боссу!"
 msgid "You're already near this Boss!"
 msgstr ""
 
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "L3/R3 + {word}"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "L3 + R3 + {word}"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "D-pad Up"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "D-pad Down"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "D-pad Left"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Components/ControllerGlyphs.cs
+msgid "D-pad Right"
+msgstr ""
+
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Components/LoadingBar.cs
 msgid "{done} / {total} MB"
 msgstr ""
@@ -1037,11 +1069,6 @@ msgstr "Показатели"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/MobileUI.cs
 msgid "Welcome to Darza's Dominion!"
 msgstr "Добро пожаловать в Darza's Dominion!"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopUI.cs
-msgid "Press Enter to send..."
-msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopMMOUI.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/DesktopUI.cs
@@ -1248,10 +1275,10 @@ msgstr "Сбросить размещение, масштаб и видимос�
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/Menus/CharacterActions.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Desktop/MinimapContainer.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileCharacterTooltip.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Mobile/Tooltips/MobileNpcTooltip.cs
-#: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "Teleport"
 msgstr "Телепорт"
 
@@ -3087,6 +3114,11 @@ msgid "{player} has reached {boss}"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
+msgid "{distance} tiles"
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
 #: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "{fromName} wants to trade."
 msgstr "{fromName} хочет обменяться с вами."
@@ -4301,10 +4333,6 @@ msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
 msgid "More ({low})"
-msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Map/MapMenu.cs
-msgid "{distance} tiles"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Map/WorldMapScreen.cs
@@ -6191,7 +6219,7 @@ msgid "Max Activation Threshold"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
-msgid "Layer 2 binds need L3 or R3 held"
+msgid "Layer 2 binds need L3 or R3 held, Layer 3 binds need both"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
@@ -6219,6 +6247,16 @@ msgstr "Сбежать (Нексус)"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Crouch / Slow Movement"
+msgstr "Присед / Медленное Перемещение"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Show Loot Content"
+msgstr "Показать Содержимое Добычи"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Camera"
 msgstr "Камера"
 
@@ -6233,6 +6271,11 @@ msgstr "Вращать Камеру Вправо"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 msgid "Reset Camera Rotation"
 msgstr "Сброс Вращения Камеры"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Offset Camera"
+msgstr "Смещение Камеры"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 msgid "Potions"
@@ -6296,6 +6339,11 @@ msgstr "Использовать Ячейку 7"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Use Slot 8"
 msgstr "Использовать Ячейку 8"
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
+msgid "Use Guild Banner"
+msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/ControllerBindingsPage.cs
 msgid "Swap Out"
@@ -6841,10 +6889,6 @@ msgid "Down"
 msgstr "Вниз"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
-msgid "Crouch / Slow Movement"
-msgstr "Присед / Медленное Перемещение"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Crouch Speed"
 msgstr "Скорость в Приседе"
 
@@ -6855,10 +6899,6 @@ msgstr "Побег"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Activate Ability"
 msgstr "Активировать Умение"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
-msgid "Use Guild Banner"
-msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Quick Pickup"
@@ -6907,10 +6947,6 @@ msgstr ""
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Use Backpack Slot 8"
 msgstr ""
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
-msgid "Offset Camera"
-msgstr "Смещение Камеры"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Reset Rotate Angle"
@@ -6963,10 +6999,6 @@ msgstr "Начать Чат Гильдии"
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Toggle Party List"
 msgstr "Переключить Список Отряда"
-
-#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
-msgid "Show Loot Content"
-msgstr "Показать Содержимое Добычи"
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/DesktopControlsPage.cs
 msgid "Scroll Sensitivity"
@@ -10503,6 +10535,14 @@ msgstr "{requester} отправил вам запрос в друзья."
 #: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
 msgid "Decline"
 msgstr "Отклонить"
+
+#: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
+msgid "Press Enter to send..."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Nodes/GameChatBox.cs
+msgid "Press {word} to chat..."
+msgstr ""
 
 #: DarzasClient/Platforms/Linux/Steam.cs
 #: DarzasClient/Platforms/Mac/Steam.cs

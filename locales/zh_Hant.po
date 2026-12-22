@@ -15402,7 +15402,19 @@ msgid "Invalid queue token. Please retry connecting."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
-msgid "The server is down for maintenance or an update. Please check our Discord for status!"
+msgid "The servers are being updated to your version of the game. Please try again soon, or check our Discord for status!"
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
+msgid "Your game is out of date. Close it and update it on Steam to keep playing."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
+msgid "Your game is out of date. Update it in the App Store to keep playing."
+msgstr ""
+
+#: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs
+msgid "Your game is out of date. Update it in the Play Store to keep playing."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Networking/Game/Handlers/GmHelloHandler.cs

@@ -3063,6 +3063,10 @@ msgid "An Arena is starting, click Join to enter!"
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
+msgid "Night of Krampus has begun! Clear his courtyard and factory to fight Krampus."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/GameUI.cs
 msgid "{boss} has spawned"
 msgstr ""
 
@@ -16272,10 +16276,6 @@ msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.HuntBosses.cs
 msgid "The ocean waves begin to churn violently..."
-msgstr ""
-
-#: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Monoliths.cs
-msgid "This fight is too close to completion to join now."
 msgstr ""
 
 #: DarzasDominion/DarzaGameServer/Worlds/Data/Dominion.Void.cs

@@ -7997,6 +7997,30 @@ msgid "Fades large enemies below you, so they do not cover shots."
 msgstr ""
 
 #: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades enemy attack areas."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades your own weapon shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades your own ability shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades your own proc shots."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "Fades your own swings."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
+msgid "The circle that shows where your volley will land."
+msgstr ""
+
+#: DarzasClient/DarzasDominion/Darza/Game/UI/Menus/OptionMenu/OptionPreviews.cs
 msgid "The dark outline around characters, enemies and objects."
 msgstr ""
 
